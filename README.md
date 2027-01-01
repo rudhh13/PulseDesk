@@ -508,6 +508,107 @@ Get dashboard statistics (requires authentication)
 - Lazy loading of components (can be enhanced)
 - Client-side caching where appropriate
 
+## AI Development Experience: Code0
+
+Code0 was used as an AI-assisted development tool to support
+codebase understanding, code review, debugging, and testing.
+
+The following activities document how Code0 was used,
+what was independently verified, and the outcomes.
+
+### Activity 1: Understanding Project Architecture
+
+**Task:** Analyze the PulseDesk MERN stack architecture.
+
+**Prompt Used:**
+"Analyze the PulseDesk project structure and explain how
+the React frontend communicates with the Express backend
+and MongoDB database. Identify the important files and
+their responsibilities without modifying any code."
+
+**Code0 Assistance:**
+[Describe the architecture explanation Code0 actually provided.]
+
+**Independent Verification:**
+[Record which frontend components, backend routes, and
+database models you manually inspected.]
+
+**Outcome:**
+[Describe what you learned or confirmed.]
+
+### Activity 2: REST API and Database Review
+
+**Task:** Review incident management APIs and MongoDB integration.
+
+**Prompt Used:**
+"Review the Express API routes, controllers, and MongoDB
+models used for incident management. Identify validation
+issues, incorrect status codes, and potential database
+errors. Do not modify files."
+
+**Code0 Assistance:**
+[Record the issues or recommendations Code0 identified.]
+
+**Independent Verification:**
+[Describe the API requests you tested using Postman
+or another API testing tool.]
+
+**Outcome:**
+[Record which API operations worked and which issues
+were fixed, if any.]
+
+### Activity 3: React Component and State Management Review
+
+**Task:** Review React components and state management.
+
+**Prompt Used:**
+"Analyze the React components responsible for displaying,
+creating, and updating incidents. Explain how component
+state, props, event handlers, and API calls work.
+Identify possible improvements without modifying code."
+
+**Code0 Assistance:**
+[Summarize the explanation or recommendations received.]
+
+**Independent Verification:**
+[Describe the components you inspected and the user
+interactions you manually tested.]
+
+**Outcome:**
+[Record the confirmed behavior or improvements.]
+
+### Activity 4: Validation and Error Handling Review
+
+**Task:** Identify potential validation and error-handling issues.
+
+**Prompt Used:**
+"Review the PulseDesk frontend and backend for missing
+input validation, API error handling, invalid database
+operations, and user-facing error messages. Suggest
+improvements without changing code."
+
+**Code0 Assistance:**
+[Describe the findings Code0 actually reported.]
+
+**Independent Verification:**
+[Record the invalid inputs, missing fields, or API
+failure scenarios you tested.]
+
+**Outcome:**
+[Describe the issues confirmed, fixes made, and
+results of retesting.]
+
+### Independent Development and Verification
+
+AI-assisted suggestions were reviewed before implementation.
+
+The final application functionality, API behavior,
+database operations, and error handling were independently
+verified wherever indicated in the activities above.
+
+Only completed and verified activities are included
+in the final assessment submission.
+
 ## License
 
 This project is created for technical assessment purposes.
